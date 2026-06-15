@@ -1,0 +1,22 @@
+{
+  "scenario": "The World",
+  "source_map": "res://assets/The_World.png",
+  "nations": [
+    { "id": 0,  "name": "Ottoman Turkic Sultanate",   "color": "#c73636", "flag": "" },
+    { "id": 1,  "name": "Azershah",                    "color": "#4590be", "flag": "Azershah.png" },
+    { "id": 2,  "name": "Greater Uzbekistan",          "color": "#248945", "flag": "" },
+    { "id": 3,  "name": "Turkestan",                   "color": "#f7f736", "flag": "" },
+    { "id": 4,  "name": "Chinese Democratic Republic", "color": "#752b81", "flag": "" },
+    { "id": 5,  "name": "Siberian Union",              "color": "#7dcab8", "flag": "" },
+    { "id": 6,  "name": "Ukrainian Republic",          "color": "#0a1e58", "flag": "" },
+    { "id": 7,  "name": "Circassian Republic",         "color": "#ba7f30", "flag": "" },
+    { "id": 8,  "name": "Gojoseon",                    "color": "#a6234d", "flag": "" },
+    { "id": 9,  "name": "Southeast Asian Republic",    "color": "#fddaec", "flag": "" },
+    { "id": 10, "name": "Australia",                   "color": "#cbeac4", "flag": "" },
+    { "id": 11, "name": "Fascist State of Iran",       "color": "#438cb8", "flag": "Fascist_Iran.png", "overlord": "Azershah" },
+    { "id": 12, "name": "Arab Islamic State",          "color": "#bd3535", "flag": "", "overlord": "Ottoman Turkic Sultanate" },
+    { "id": 13, "name": "Hindi Free State",            "color": "#e9e936", "flag": "", "overlord": "Turkestan" },
+    { "id": 14, "name": "Mongolian Republic",          "color": "#722a7e", "flag": "", "overlord": "Chinese Democratic Republic" },
+    { "id": 15, "name": "Muscovy",                     "color": "#0e225a", "flag": "", "overlord": "Ukrainian Republic" }
+  ]
+}

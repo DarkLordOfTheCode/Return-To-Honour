@@ -1,0 +1,119 @@
+# Blank countries to add in mapchart.net
+
+Colour ONLY the countries still **gray**; skip any already coloured.
+Convention: **cold = supports the Turks, warm = does not.** Defaults below are guesses you can change — tell me to flip any and I'll re-colour.
+
+
+## Supporters — COLD colours (20)
+
+- `#298c38`  Algeria  _(Africa)_
+- `#b12bcd`  Chad  _(Africa)_
+- `#0a82cd`  Comoros  _(Africa)_
+- `#3f8c65`  Djibouti  _(Africa)_
+- `#8e4ccd`  Egypt  _(Africa)_
+- `#3f798c`  Gambia  _(Africa)_
+- `#792bcd`  Guinea  _(Africa)_
+- `#0a3acd`  Libya  _(Africa)_
+- `#482bcd`  Mali  _(Africa)_
+- `#610acd`  Mauritania  _(Africa)_
+- `#240acd`  Niger  _(Africa)_
+- `#148c12`  Senegal  _(Africa)_
+- `#920acd`  Somalia  _(Africa)_
+- `#12578c`  Sudan  _(Africa)_
+- `#604ccd`  Tunisia  _(Africa)_
+- `#c14ccd`  Bangladesh  _(South & Southeast Asia)_
+- `#0a5ecd`  Malaysia  _(South & Southeast Asia)_
+- `#2b91cd`  Indonesia  _(South & Southeast Asia)_
+- `#2b43cd`  Brunei  _(South & Southeast Asia)_
+- `#bd0acd`  Albania  _(Europe stragglers)_
+
+## Non-supporters — WARM colours (88)
+
+- `#cd8e4c`  Angola  _(Africa)_
+- `#8c6d29`  Benin  _(Africa)_
+- `#cd460a`  Botswana  _(Africa)_
+- `#cd4c66`  Burkina Faso  _(Africa)_
+- `#cd2b4e`  Burundi  _(Africa)_
+- `#cd850a`  Cabo Verde  _(Africa)_
+- `#8c2e29`  Cameroon  _(Africa)_
+- `#cd0a3d`  Central African Republic  _(Africa)_
+- `#8c4f3f`  Republic of the Congo  _(Africa)_
+- `#cd792b`  DR Congo  _(Africa)_
+- `#cd2b2c`  Cote d'Ivoire  _(Africa)_
+- `#cd0a0a`  Equatorial Guinea  _(Africa)_
+- `#8c1912`  Eritrea  _(Africa)_
+- `#cd6f4c`  Eswatini  _(Africa)_
+- `#cd660a`  Ethiopia  _(Africa)_
+- `#cd942b`  Gabon  _(Africa)_
+- `#8c7b3f`  Ghana  _(Africa)_
+- `#8c6312`  Guinea-Bissau  _(Africa)_
+- `#cd0a23`  Kenya  _(Africa)_
+- `#8c3312`  Lesotho  _(Africa)_
+- `#8c4429`  Liberia  _(Africa)_
+- `#cd4c52`  Madagascar  _(Africa)_
+- `#cd662b`  Malawi  _(Africa)_
+- `#cda14c`  Mozambique  _(Africa)_
+- `#cd2b3d`  Namibia  _(Africa)_
+- `#cd560a`  Nigeria  _(Africa)_
+- `#cd760a`  Rwanda  _(Africa)_
+- `#8c3f3f`  Sierra Leone  _(Africa)_
+- `#cd7f4c`  South Africa  _(Africa)_
+- `#8c7112`  South Sudan  _(Africa)_
+- `#cd2b5b`  Tanzania  _(Africa)_
+- `#8c2612`  Togo  _(Africa)_
+- `#cd862b`  Uganda  _(Africa)_
+- `#cd0a30`  Zambia  _(Africa)_
+- `#cd4c72`  Zimbabwe  _(Africa)_
+- `#cd0a16`  Argentina  _(South America)_
+- `#8c3829`  Bolivia  _(South America)_
+- `#cd4c5c`  Brazil  _(South America)_
+- `#cd6f2b`  Chile  _(South America)_
+- `#8c723f`  Colombia  _(South America)_
+- `#cd974c`  Ecuador  _(South America)_
+- `#8c7629`  Guyana  _(South America)_
+- `#cd5d2b`  Paraguay  _(South America)_
+- `#cd2b46`  Peru  _(South America)_
+- `#cd774c`  Suriname  _(South America)_
+- `#cd2b35`  Uruguay  _(South America)_
+- `#cd5e0a`  Venezuela  _(South America)_
+- `#cd6e0a`  Guatemala  _(Central America & Caribbean)_
+- `#8c473f`  Belize  _(Central America & Caribbean)_
+- `#cd4e0a`  Honduras  _(Central America & Caribbean)_
+- `#cd864c`  El Salvador  _(Central America & Caribbean)_
+- `#8c6a12`  Nicaragua  _(Central America & Caribbean)_
+- `#cd0a44`  Costa Rica  _(Central America & Caribbean)_
+- `#cd3f0a`  Panama  _(Central America & Caribbean)_
+- `#cd7d0a`  Haiti  _(Central America & Caribbean)_
+- `#8c1212`  Dominican Republic  _(Central America & Caribbean)_
+- `#cd8d2b`  Jamaica  _(Central America & Caribbean)_
+- `#cd0a1d`  Bahamas  _(Central America & Caribbean)_
+- `#cd0a29`  Trinidad and Tobago  _(Central America & Caribbean)_
+- `#8c2c12`  India  _(South & Southeast Asia)_
+- `#cd572b`  Sri Lanka  _(South & Southeast Asia)_
+- `#cd4c6c`  Nepal  _(South & Southeast Asia)_
+- `#cd2b54`  Bhutan  _(South & Southeast Asia)_
+- `#cd0a10`  Myanmar  _(South & Southeast Asia)_
+- `#cd4c4c`  Thailand  _(South & Southeast Asia)_
+- `#cd0a36`  Laos  _(South & Southeast Asia)_
+- `#cd802b`  Cambodia  _(South & Southeast Asia)_
+- `#8c2012`  Vietnam  _(South & Southeast Asia)_
+- `#8c3e29`  Philippines  _(South & Southeast Asia)_
+- `#8c2929`  Timor-Leste  _(South & Southeast Asia)_
+- `#cd9c4c`  Australia  _(Oceania)_
+- `#8c3329`  New Zealand  _(Oceania)_
+- `#8c543f`  Papua New Guinea  _(Oceania)_
+- `#cd4c61`  Fiji  _(Oceania)_
+- `#cd742b`  Solomon Islands  _(Oceania)_
+- `#cd4c57`  Vanuatu  _(Oceania)_
+- `#cd8a0a`  Norway  _(Europe stragglers)_
+- `#cd6a0a`  Sweden  _(Europe stragglers)_
+- `#8c7129`  Finland  _(Europe stragglers)_
+- `#8c763f`  Denmark  _(Europe stragglers)_
+- `#cd7b4c`  Iceland  _(Europe stragglers)_
+- `#cd2b39`  Ireland  _(Europe stragglers)_
+- `#cd6a2b`  Netherlands  _(Europe stragglers)_
+- `#cd620a`  Belgium  _(Europe stragglers)_
+- `#8c4b3f`  Luxembourg  _(Europe stragglers)_
+- `#cd4a0a`  Austria  _(Europe stragglers)_
+- `#cd2b41`  Czechia  _(Europe stragglers)_
+- `#cd520a`  Bulgaria  _(Europe stragglers)_

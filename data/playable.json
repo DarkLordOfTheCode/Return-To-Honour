@@ -1,0 +1,41 @@
+{
+  "_note": "The six playable Turkic states. 'name' must match a nation in bad_beginning.json so the map can identify the player's territory. The four Central Asian SSRs share a near-identical hatch colour on the source map, so pixel-identify cannot always tell them apart — a known limitation.",
+  "nations": [
+    {
+      "name": "Azerbaijan",
+      "color": "#4eb0cf",
+      "flag": "Azershah.png",
+      "objective": "Build a just government, overthrow the corrupt regime, reclaim the Armenian-occupied territories, and defeat the Iranians and the Talish Republic of Mughan to unite the whole of Azerbaijan."
+    },
+    {
+      "name": "Turkey",
+      "color": "#a4cce1",
+      "flag": "",
+      "objective": "Drive the British and French from the north, defeat the Kurds, Arabs, Armenians and Iranians in the east, and break the Italians in the south."
+    },
+    {
+      "name": "Kazakhstan SSR",
+      "color": "#4dabc6",
+      "flag": "",
+      "objective": "Declare independence from the USSR, defeat the Russians, and unite the Turkic peoples. (Optional path)"
+    },
+    {
+      "name": "Uzbekistan SSR",
+      "color": "#4aa9c7",
+      "flag": "",
+      "objective": "Declare independence from the USSR, defeat the Russians, and unite the Turkic peoples. (Optional path)"
+    },
+    {
+      "name": "Turkmenistan SSR",
+      "color": "#4da9c6",
+      "flag": "",
+      "objective": "Declare independence from the USSR, defeat the Russians, and unite the Turkic peoples. (Optional path)"
+    },
+    {
+      "name": "Kyrgyzstan SSR",
+      "color": "#4aa5c1",
+      "flag": "",
+      "objective": "Declare independence from the USSR, defeat the Russians, and unite the Turkic peoples. (Optional path)"
+    }
+  ]
+}

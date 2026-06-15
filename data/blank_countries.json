@@ -1,0 +1,653 @@
+{
+  "_note": "Apply in mapchart ONLY to countries still gray. COLD = supports the Turks, WARM = does not. Stances are editable defaults; ask to flip any and the colour swaps pools. Re-export and the game auto-extracts these.",
+  "countries": [
+    {
+      "name": "Algeria",
+      "color": "#298c38",
+      "region": "Africa",
+      "stance": "support"
+    },
+    {
+      "name": "Angola",
+      "color": "#cd8e4c",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Benin",
+      "color": "#8c6d29",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Botswana",
+      "color": "#cd460a",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Burkina Faso",
+      "color": "#cd4c66",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Burundi",
+      "color": "#cd2b4e",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Cabo Verde",
+      "color": "#cd850a",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Cameroon",
+      "color": "#8c2e29",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Central African Republic",
+      "color": "#cd0a3d",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Chad",
+      "color": "#b12bcd",
+      "region": "Africa",
+      "stance": "support"
+    },
+    {
+      "name": "Comoros",
+      "color": "#0a82cd",
+      "region": "Africa",
+      "stance": "support"
+    },
+    {
+      "name": "Republic of the Congo",
+      "color": "#8c4f3f",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "DR Congo",
+      "color": "#cd792b",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Cote d'Ivoire",
+      "color": "#cd2b2c",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Djibouti",
+      "color": "#3f8c65",
+      "region": "Africa",
+      "stance": "support"
+    },
+    {
+      "name": "Egypt",
+      "color": "#8e4ccd",
+      "region": "Africa",
+      "stance": "support"
+    },
+    {
+      "name": "Equatorial Guinea",
+      "color": "#cd0a0a",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Eritrea",
+      "color": "#8c1912",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Eswatini",
+      "color": "#cd6f4c",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Ethiopia",
+      "color": "#cd660a",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Gabon",
+      "color": "#cd942b",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Gambia",
+      "color": "#3f798c",
+      "region": "Africa",
+      "stance": "support"
+    },
+    {
+      "name": "Ghana",
+      "color": "#8c7b3f",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Guinea",
+      "color": "#792bcd",
+      "region": "Africa",
+      "stance": "support"
+    },
+    {
+      "name": "Guinea-Bissau",
+      "color": "#8c6312",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Kenya",
+      "color": "#cd0a23",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Lesotho",
+      "color": "#8c3312",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Liberia",
+      "color": "#8c4429",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Libya",
+      "color": "#0a3acd",
+      "region": "Africa",
+      "stance": "support"
+    },
+    {
+      "name": "Madagascar",
+      "color": "#cd4c52",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Malawi",
+      "color": "#cd662b",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Mali",
+      "color": "#482bcd",
+      "region": "Africa",
+      "stance": "support"
+    },
+    {
+      "name": "Mauritania",
+      "color": "#610acd",
+      "region": "Africa",
+      "stance": "support"
+    },
+    {
+      "name": "Mozambique",
+      "color": "#cda14c",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Namibia",
+      "color": "#cd2b3d",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Niger",
+      "color": "#240acd",
+      "region": "Africa",
+      "stance": "support"
+    },
+    {
+      "name": "Nigeria",
+      "color": "#cd560a",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Rwanda",
+      "color": "#cd760a",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Senegal",
+      "color": "#148c12",
+      "region": "Africa",
+      "stance": "support"
+    },
+    {
+      "name": "Sierra Leone",
+      "color": "#8c3f3f",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Somalia",
+      "color": "#920acd",
+      "region": "Africa",
+      "stance": "support"
+    },
+    {
+      "name": "South Africa",
+      "color": "#cd7f4c",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "South Sudan",
+      "color": "#8c7112",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Sudan",
+      "color": "#12578c",
+      "region": "Africa",
+      "stance": "support"
+    },
+    {
+      "name": "Tanzania",
+      "color": "#cd2b5b",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Togo",
+      "color": "#8c2612",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Tunisia",
+      "color": "#604ccd",
+      "region": "Africa",
+      "stance": "support"
+    },
+    {
+      "name": "Uganda",
+      "color": "#cd862b",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Zambia",
+      "color": "#cd0a30",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Zimbabwe",
+      "color": "#cd4c72",
+      "region": "Africa",
+      "stance": "oppose"
+    },
+    {
+      "name": "Argentina",
+      "color": "#cd0a16",
+      "region": "South America",
+      "stance": "oppose"
+    },
+    {
+      "name": "Bolivia",
+      "color": "#8c3829",
+      "region": "South America",
+      "stance": "oppose"
+    },
+    {
+      "name": "Brazil",
+      "color": "#cd4c5c",
+      "region": "South America",
+      "stance": "oppose"
+    },
+    {
+      "name": "Chile",
+      "color": "#cd6f2b",
+      "region": "South America",
+      "stance": "oppose"
+    },
+    {
+      "name": "Colombia",
+      "color": "#8c723f",
+      "region": "South America",
+      "stance": "oppose"
+    },
+    {
+      "name": "Ecuador",
+      "color": "#cd974c",
+      "region": "South America",
+      "stance": "oppose"
+    },
+    {
+      "name": "Guyana",
+      "color": "#8c7629",
+      "region": "South America",
+      "stance": "oppose"
+    },
+    {
+      "name": "Paraguay",
+      "color": "#cd5d2b",
+      "region": "South America",
+      "stance": "oppose"
+    },
+    {
+      "name": "Peru",
+      "color": "#cd2b46",
+      "region": "South America",
+      "stance": "oppose"
+    },
+    {
+      "name": "Suriname",
+      "color": "#cd774c",
+      "region": "South America",
+      "stance": "oppose"
+    },
+    {
+      "name": "Uruguay",
+      "color": "#cd2b35",
+      "region": "South America",
+      "stance": "oppose"
+    },
+    {
+      "name": "Venezuela",
+      "color": "#cd5e0a",
+      "region": "South America",
+      "stance": "oppose"
+    },
+    {
+      "name": "Guatemala",
+      "color": "#cd6e0a",
+      "region": "Central America & Caribbean",
+      "stance": "oppose"
+    },
+    {
+      "name": "Belize",
+      "color": "#8c473f",
+      "region": "Central America & Caribbean",
+      "stance": "oppose"
+    },
+    {
+      "name": "Honduras",
+      "color": "#cd4e0a",
+      "region": "Central America & Caribbean",
+      "stance": "oppose"
+    },
+    {
+      "name": "El Salvador",
+      "color": "#cd864c",
+      "region": "Central America & Caribbean",
+      "stance": "oppose"
+    },
+    {
+      "name": "Nicaragua",
+      "color": "#8c6a12",
+      "region": "Central America & Caribbean",
+      "stance": "oppose"
+    },
+    {
+      "name": "Costa Rica",
+      "color": "#cd0a44",
+      "region": "Central America & Caribbean",
+      "stance": "oppose"
+    },
+    {
+      "name": "Panama",
+      "color": "#cd3f0a",
+      "region": "Central America & Caribbean",
+      "stance": "oppose"
+    },
+    {
+      "name": "Haiti",
+      "color": "#cd7d0a",
+      "region": "Central America & Caribbean",
+      "stance": "oppose"
+    },
+    {
+      "name": "Dominican Republic",
+      "color": "#8c1212",
+      "region": "Central America & Caribbean",
+      "stance": "oppose"
+    },
+    {
+      "name": "Jamaica",
+      "color": "#cd8d2b",
+      "region": "Central America & Caribbean",
+      "stance": "oppose"
+    },
+    {
+      "name": "Bahamas",
+      "color": "#cd0a1d",
+      "region": "Central America & Caribbean",
+      "stance": "oppose"
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "color": "#cd0a29",
+      "region": "Central America & Caribbean",
+      "stance": "oppose"
+    },
+    {
+      "name": "India",
+      "color": "#8c2c12",
+      "region": "South & Southeast Asia",
+      "stance": "oppose"
+    },
+    {
+      "name": "Bangladesh",
+      "color": "#c14ccd",
+      "region": "South & Southeast Asia",
+      "stance": "support"
+    },
+    {
+      "name": "Sri Lanka",
+      "color": "#cd572b",
+      "region": "South & Southeast Asia",
+      "stance": "oppose"
+    },
+    {
+      "name": "Nepal",
+      "color": "#cd4c6c",
+      "region": "South & Southeast Asia",
+      "stance": "oppose"
+    },
+    {
+      "name": "Bhutan",
+      "color": "#cd2b54",
+      "region": "South & Southeast Asia",
+      "stance": "oppose"
+    },
+    {
+      "name": "Myanmar",
+      "color": "#cd0a10",
+      "region": "South & Southeast Asia",
+      "stance": "oppose"
+    },
+    {
+      "name": "Thailand",
+      "color": "#cd4c4c",
+      "region": "South & Southeast Asia",
+      "stance": "oppose"
+    },
+    {
+      "name": "Laos",
+      "color": "#cd0a36",
+      "region": "South & Southeast Asia",
+      "stance": "oppose"
+    },
+    {
+      "name": "Cambodia",
+      "color": "#cd802b",
+      "region": "South & Southeast Asia",
+      "stance": "oppose"
+    },
+    {
+      "name": "Vietnam",
+      "color": "#8c2012",
+      "region": "South & Southeast Asia",
+      "stance": "oppose"
+    },
+    {
+      "name": "Malaysia",
+      "color": "#0a5ecd",
+      "region": "South & Southeast Asia",
+      "stance": "support"
+    },
+    {
+      "name": "Indonesia",
+      "color": "#2b91cd",
+      "region": "South & Southeast Asia",
+      "stance": "support"
+    },
+    {
+      "name": "Brunei",
+      "color": "#2b43cd",
+      "region": "South & Southeast Asia",
+      "stance": "support"
+    },
+    {
+      "name": "Philippines",
+      "color": "#8c3e29",
+      "region": "South & Southeast Asia",
+      "stance": "oppose"
+    },
+    {
+      "name": "Timor-Leste",
+      "color": "#8c2929",
+      "region": "South & Southeast Asia",
+      "stance": "oppose"
+    },
+    {
+      "name": "Australia",
+      "color": "#cd9c4c",
+      "region": "Oceania",
+      "stance": "oppose"
+    },
+    {
+      "name": "New Zealand",
+      "color": "#8c3329",
+      "region": "Oceania",
+      "stance": "oppose"
+    },
+    {
+      "name": "Papua New Guinea",
+      "color": "#8c543f",
+      "region": "Oceania",
+      "stance": "oppose"
+    },
+    {
+      "name": "Fiji",
+      "color": "#cd4c61",
+      "region": "Oceania",
+      "stance": "oppose"
+    },
+    {
+      "name": "Solomon Islands",
+      "color": "#cd742b",
+      "region": "Oceania",
+      "stance": "oppose"
+    },
+    {
+      "name": "Vanuatu",
+      "color": "#cd4c57",
+      "region": "Oceania",
+      "stance": "oppose"
+    },
+    {
+      "name": "Norway",
+      "color": "#cd8a0a",
+      "region": "Europe stragglers (only if still gray)",
+      "stance": "oppose"
+    },
+    {
+      "name": "Sweden",
+      "color": "#cd6a0a",
+      "region": "Europe stragglers (only if still gray)",
+      "stance": "oppose"
+    },
+    {
+      "name": "Finland",
+      "color": "#8c7129",
+      "region": "Europe stragglers (only if still gray)",
+      "stance": "oppose"
+    },
+    {
+      "name": "Denmark",
+      "color": "#8c763f",
+      "region": "Europe stragglers (only if still gray)",
+      "stance": "oppose"
+    },
+    {
+      "name": "Iceland",
+      "color": "#cd7b4c",
+      "region": "Europe stragglers (only if still gray)",
+      "stance": "oppose"
+    },
+    {
+      "name": "Ireland",
+      "color": "#cd2b39",
+      "region": "Europe stragglers (only if still gray)",
+      "stance": "oppose"
+    },
+    {
+      "name": "Netherlands",
+      "color": "#cd6a2b",
+      "region": "Europe stragglers (only if still gray)",
+      "stance": "oppose"
+    },
+    {
+      "name": "Belgium",
+      "color": "#cd620a",
+      "region": "Europe stragglers (only if still gray)",
+      "stance": "oppose"
+    },
+    {
+      "name": "Luxembourg",
+      "color": "#8c4b3f",
+      "region": "Europe stragglers (only if still gray)",
+      "stance": "oppose"
+    },
+    {
+      "name": "Austria",
+      "color": "#cd4a0a",
+      "region": "Europe stragglers (only if still gray)",
+      "stance": "oppose"
+    },
+    {
+      "name": "Czechia",
+      "color": "#cd2b41",
+      "region": "Europe stragglers (only if still gray)",
+      "stance": "oppose"
+    },
+    {
+      "name": "Bulgaria",
+      "color": "#cd520a",
+      "region": "Europe stragglers (only if still gray)",
+      "stance": "oppose"
+    },
+    {
+      "name": "Albania",
+      "color": "#bd0acd",
+      "region": "Europe stragglers (only if still gray)",
+      "stance": "support"
+    }
+  ]
+}
